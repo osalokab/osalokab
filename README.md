@@ -123,10 +123,10 @@ I am a technology student and software developer focused on understanding how co
     <td width="50%" valign="top">
       <h3>🌐 Multi-Threaded TCP Client/Server Suite</h3>
       <p><b>Domain:</b> Network Programming & Systems</p>
-      <p>A robust client-server desktop communication suite built on .NET. Features asynchronous network streams, thread-isolated receiving loops, and a responsive Windows Forms monitoring interface.</p>
-      <p><code>C#</code> • <code>.NET</code> • <code>TCP/IP Sockets</code> • <code>WinForms</code></p>
+      <p>SyncPulse is a .NET client-server suite for messaging, file transfers, and voice and video calls on local networks. It uses TCP for messaging and call signaling, UDP for media relay, and WPF for its desktop interfaces.</p>
+      <p><code>C#</code> • <code>.NET</code> • <code>TCP/UDP</code> • <code>WPF</code></p>
       <p><i>Status: Completed</i></p>
-      <a href="YOUR_REPOSITORY_LINK_OR_LEAVE_EMPTY"><b>View Project Repository →</b></a>
+      <a href="https://github.com/osalokab/SyncPulse"><b>View Project Repository →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>⚙️ Lexical Analyzer & Grammar Parser</h3>
