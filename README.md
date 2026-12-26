@@ -107,7 +107,7 @@ I am a technology student and software developer focused on understanding how co
       <p>An ongoing R&D project targeted at preprocessing, segmenting, and recognizing historical and low-resource script patterns. Focuses on dataset preparation, morphological cleaning, and machine learning integration.</p>
       <p><code>Python</code> • <code>OpenCV</code> • <code>NumPy</code> • <code>ML</code></p>
       <p><i>Status: Active Research & Development</i></p>
-      <a href="YOUR_REPOSITORY_LINK_OR_LEAVE_EMPTY"><b>View Project Repository →</b></a>
+      <a href="https://github.com/osalokab/Dongba-OCR"><b>View Project Repository →</b></a>
     </td>
     <td width="50%" valign="top">
       <h3>🖼️ Image Processing Toolkit</h3>
