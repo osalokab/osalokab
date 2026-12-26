@@ -163,6 +163,16 @@ I am a technology student and software developer focused on understanding how co
       <p><i>Status: Architecture & Specifications Study</i></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📚 Papers Hypothesis — Literature Discovery Toolkit</h3>
+      <p><b>Domain:</b> Research Automation & Bibliographic Data</p>
+      <p>Python tools that search scholarly indexes for literature on emerging technologies and accounting, oversight, and audit systems. The tools deduplicate references, export RIS records, and organize available PDFs by research hypothesis.</p>
+      <p><code>Python</code> • <code>Scholarly APIs</code> • <code>RIS</code></p>
+      <p><i>Status: Research Toolkit</i></p>
+      <a href="https://github.com/osalokab/Papers-Hypothesis"><b>View Project Repository →</b></a>
+    </td>
+  </tr>
 </table>
 
 ---
