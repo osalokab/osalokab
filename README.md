@@ -106,7 +106,7 @@ I am a technology student and software developer focused on understanding how co
       <h3>🔍 Optical Character Recognition Pipeline</h3>
       <p><b>Domain:</b> Computer Vision & Low-Resource Language Processing</p>
       <p>An ongoing R&D project targeted at preprocessing, segmenting, and recognizing historical and low-resource script patterns. Focuses on dataset preparation, morphological cleaning, and machine learning integration.</p>
-      <p><code>Python</code> • <code>OpenCV</code> • <code>NumPy</code> • <code>ML</code></p>
+      <p><code>Python</code> • <code>OpenCV</code> • <code>NumPy</code> • <code>Ultralytics YOLOv8</code> • <code>ML</code></p>
       <p><i>Status: Active Research & Development</i></p>
       <a href="https://github.com/osalokab/Dongba-OCR"><b>View Project Repository →</b></a>
     </td>
