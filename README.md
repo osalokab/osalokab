@@ -54,7 +54,7 @@ I am a technology student and software developer focused on understanding how co
     <td valign="top"><b>Systems & Networking</b></td>
     <td>
       <img src="https://img.shields.io/badge/Socket_Programming-181717?style=flat-square" alt="Sockets" />
-      <img src="https://img.shields.io/badge/TCP%2FIP-24292e?style=flat-square" alt="TCP/IP" />
+      <a href="https://github.com/osalokab/SyncPulse"><img src="https://img.shields.io/badge/TCP%2FIP-24292e?style=flat-square" alt="TCP/IP" /></a>
       <a href="https://github.com/osalokab/SyncPulse"><img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square" alt="WPF" /></a>
       <img src="https://img.shields.io/badge/Client--Server_Architecture-333333?style=flat-square" alt="Client-Server" />
       <img src="https://img.shields.io/badge/Multi--Threading-444444?style=flat-square" alt="Multi-threading" />
