@@ -44,6 +44,7 @@ I am a technology student and software developer focused on understanding how co
     <td>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <a href="https://github.com/osalokab/Dongba-OCR"><img src="https://img.shields.io/badge/Ultralytics%20YOLOv8-111F68?style=flat-square" alt="Ultralytics YOLOv8" /></a>
       <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
       <img src="https://img.shields.io/badge/OCR_Pipelines-24292e?style=flat-square" alt="OCR" />
       <img src="https://img.shields.io/badge/Machine_Learning-1f425f?style=flat-square" alt="Machine Learning" />
